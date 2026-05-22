@@ -1,0 +1,680 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>Project</title>
+    <link rel="stylesheet" href="https://use.typekit.net/cng6map.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,400,0,0&icon_names=search" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="headerdiv">
+
+            <span id="logospan">
+                <img id="logo" src="Images/.png">
+            </span>
+                
+            <nav id="links">
+                
+                <span class="locationbutton">
+                    <button id="locationbtn">LOCATION ▾</button>
+                    <div id="locationdropdown">
+                        <button id="india">India</button>
+                        <button id="usa">USA</button>
+                    </div>
+                </span>
+            
+                <span class="moviebutton">
+                    <button id="moviebtn">MOVIES ▾</button>
+                    <div id="moviedropdown">
+                        <button id="nsbtn">Now Showing</button>
+                        <button id="csbtn">Coming Soon</button>
+                    </div>
+                </span>
+
+                <button id="meb">MENU</button>
+                <button id="gcb">GIFT CARDS</button>
+            </nav>
+
+            <span id="otherlinks">
+                <span>
+                    <button id="signin">Sign In</button>
+                </span>
+
+                <span>
+                    <button id="searchicon">
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                </span>
+            </span>
+
+        </div>
+    </header>
+
+
+    <div id="signinmodalcontainer">
+        <div id="signinmodal">
+
+            <div id="signinmodalheader"></div>
+
+            <div id="signinformoptionbuttonsdiv">
+                <div id="signinformoptionbuttons">
+                    <button id="sibutton">SIGN IN</button><button id="joinbutton">JOIN</button>
+                </div>
+            </div>
+
+            <div id="forms">
+
+                <form id="signinform"> 
+
+                <label for="si-email" class="e-p-label">EMAIL</label>
+                <input type="text" id="si-email" placeholder="Email" class="typeinput1">
+                <br>
+                <label for="si-password" class="e-p-label">PASSWORD</label>
+                <input type="password" id="si-password" placeholder="Password" class="typeinput1">
+
+                <p class="termsreminder" style="padding-right: 32px; padding-left: 32px;">By clicking "Sign In" I agree to the Terms and Conditions &amp; Privacy Policy. I also consent to the collection and use of my Personal Information as described in the Notice regarding Loyalty Programs.</p>
+
+                <button type="submit" id="sisubmitbtn" disabled>SIGN IN</button>
+                
+                <br><br>
+
+                <div style="text-align: left; padding-left: 32px;">
+                    <label><input type="checkbox" id="si-remember"> Remember me</label>
+                </div>
+
+                </form>
+
+                <form id="joinform"> 
+    
+                    <div style="display: flex; justify-content: space-between; padding: 32px; box-sizing: border-box;"> 
+
+                        <span>
+                            <label for="firstname" class="fn-ln-label">FIRST NAME</label>
+                            <input type="text" id="firstname" placeholder="First Name" class="nametypeinput">
+                        </span>
+
+                        <span>
+                            <label for="lastname" class="fn-ln-label">LAST NAME</label>
+                            <input type="text" id="lastname" placeholder="Last Name" class="nametypeinput" style="width: 194.4px">
+                        </span>
+                    
+                    </div>
+
+                    <label for="join-email" class="e-p-label">EMAIL</label>
+                    <input type="text" id="join-email" placeholder="Email" class="typeinput2">
+                    <br>
+                    <label for="join-password" class="e-p-label">PASSWORD</label>
+                    <input type="password" id="join-password" placeholder="Password" class="typeinput2">
+    
+                    <p class="termsreminder" style="padding-right: 32px; padding-left: 32px">By clicking "Join" I agree to the Terms and Conditions &amp; Privacy Policy. I also consent to the collection and use of my Personal Information as described in the Notice regarding Loyalty Programs.</p>
+    
+                    <button type="submit" id="joinsubmitbtn" disabled>JOIN</button>
+                    
+                    <br><br>
+
+                    <div style="text-align: left; padding-left: 32px;">
+                        <label><input type="checkbox" id="join-remember"> Remember me</label>
+                    </div>
+
+                </form>
+
+            </div>
+            
+        </div>
+    </div>
+
+
+    <div id="searchmodalcontainer">
+        <div id="searchmodal">
+
+            <div id="searchinputdiv">
+                <svg style="width: 28px; margin-right: 10px; margin-bottom: 3px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z"/></svg>
+                <input type="text" placeholder="Search movies..." id="searchinput">
+            </div>
+
+            <div id="searchresults"></div>
+
+        </div>
+    </div>
+
+
+    <div id="gc">
+        <div id="gc-inner">
+            <h2 style="font-family: 'futura-pt-bold', sans-serif; margin-top: 0;">GIFT CARDS</h2>
+
+            <div class="gc-card">
+                <div class="gc-card-img" style="background: linear-gradient(135deg, #ba0c2f, #101820);">
+                    <span class="gc-card-label">CLASSIC</span>
+                </div>
+                <div class="gc-card-info">
+                    <span class="gc-card-name">Classic Gift Card</span>
+                    <span class="pric gc-pric" data-pric="2000">₹2000</span>
+                </div>
+                <div class="gc-qty-controls">
+                    <button class="gc-qty-btn" data-id="classic" data-action="dec">−</button>
+                    <span class="gc-qty" id="qty-classic">0</span>
+                    <button class="gc-qty-btn" data-id="classic" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="gc-card">
+                <div class="gc-card-img" style="background: linear-gradient(135deg, #f5b942, #ba0c2f);">
+                    <span class="gc-card-label">PREMIUM</span>
+                </div>
+                <div class="gc-card-info">
+                    <span class="gc-card-name">Premium Gift Card</span>
+                    <span class="pric gc-pric" data-pric="5000">₹5000</span>
+                </div>
+                <div class="gc-qty-controls">
+                    <button class="gc-qty-btn" data-id="premium" data-action="dec">−</button>
+                    <span class="gc-qty" id="qty-premium">0</span>
+                    <button class="gc-qty-btn" data-id="premium" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="gc-card">
+                <div class="gc-card-img" style="background: linear-gradient(135deg, #222, #f5b942);">
+                    <span class="gc-card-label">ULTRA</span>
+                </div>
+                <div class="gc-card-info">
+                    <span class="gc-card-name">Ultra Gift Card</span>
+                    <span class="pric gc-pric" data-pric="10000">₹10000</span>
+                </div>
+                <div class="gc-qty-controls">
+                    <button class="gc-qty-btn" data-id="ultra" data-action="dec">−</button>
+                    <span class="gc-qty" id="qty-ultra">0</span>
+                    <button class="gc-qty-btn" data-id="ultra" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="gc-total-row">
+                <span>Total:</span>
+                <span id="gc-total" class="gc-total-val">₹0</span>
+            </div>
+
+            <button id="gc-checkout-btn">CHECKOUT</button>
+        </div>
+    </div>
+
+
+    <div id="me">
+        <div id="me-inner">
+            <h2 style="font-family: 'futura-pt-bold', sans-serif; margin-top: 0;">MENU</h2>
+
+            <div class="snack-item">
+                <div class="snack-info">
+                    <span class="snack-name">Salted Popcorn</span>
+                    <span class="pric snack-pric" data-pric="350">₹350</span>
+                </div>
+                <div class="snack-qty-controls">
+                    <button class="snack-qty-btn" data-id="salted-popcorn" data-action="dec">−</button>
+                    <span class="snack-qty" id="qty-salted-popcorn">0</span>
+                    <button class="snack-qty-btn" data-id="salted-popcorn" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="snack-item">
+                <div class="snack-info">
+                    <span class="snack-name">Butter Popcorn</span>
+                    <span class="pric snack-pric" data-pric="380">₹380</span>
+                </div>
+                <div class="snack-qty-controls">
+                    <button class="snack-qty-btn" data-id="butter-popcorn" data-action="dec">−</button>
+                    <span class="snack-qty" id="qty-butter-popcorn">0</span>
+                    <button class="snack-qty-btn" data-id="butter-popcorn" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="snack-item">
+                <div class="snack-info">
+                    <span class="snack-name">Caramel Popcorn</span>
+                    <span class="pric snack-pric" data-pric="420">₹420</span>
+                </div>
+                <div class="snack-qty-controls">
+                    <button class="snack-qty-btn" data-id="caramel-popcorn" data-action="dec">−</button>
+                    <span class="snack-qty" id="qty-caramel-popcorn">0</span>
+                    <button class="snack-qty-btn" data-id="caramel-popcorn" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="snack-item">
+                <div class="snack-info">
+                    <span class="snack-name">Soda</span>
+                    <span class="pric snack-pric" data-pric="180">₹180</span>
+                </div>
+                <div class="snack-qty-controls">
+                    <button class="snack-qty-btn" data-id="soda" data-action="dec">−</button>
+                    <span class="snack-qty" id="qty-soda">0</span>
+                    <button class="snack-qty-btn" data-id="soda" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="snack-item">
+                <div class="snack-info">
+                    <span class="snack-name">Water</span>
+                    <span class="pric snack-pric" data-pric="80">₹80</span>
+                </div>
+                <div class="snack-qty-controls">
+                    <button class="snack-qty-btn" data-id="water" data-action="dec">−</button>
+                    <span class="snack-qty" id="qty-water">0</span>
+                    <button class="snack-qty-btn" data-id="water" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="snack-item">
+                <div class="snack-info">
+                    <span class="snack-name">Nachos with Dip</span>
+                    <span class="pric snack-pric" data-pric="450">₹450</span>
+                </div>
+                <div class="snack-qty-controls">
+                    <button class="snack-qty-btn" data-id="nachos" data-action="dec">−</button>
+                    <span class="snack-qty" id="qty-nachos">0</span>
+                    <button class="snack-qty-btn" data-id="nachos" data-action="inc">+</button>
+                </div>
+            </div>
+
+            <div class="snack-total-row">
+                <span>Total:</span>
+                <span id="snack-total" class="snack-total-val">₹0</span>
+            </div>
+
+            <button id="snack-add-btn">ADD TO ORDER</button>
+        </div>
+    </div>
+
+
+    <div id="nowshowing">
+        <h1>NOW SHOWING</h1>
+
+        <div class="ns-row">
+
+            <div class="ns-movie-div1" data-movie="thebride">
+                <img src="Images/TB.jpg">
+                <span style="display:flex; justify-content:space-between">
+                    <p class="movietitle">THE BRIDE! (2026)</p>
+                    <button class="buybutton" data-movie="thebride">BUY</button>
+                </span>
+                <p class="moviedesc">Frankenstein meets his mate in Maggie Gyllenhaal's adaptation</p>
+            </div>
+
+            <div class="ns-movie-div1" data-movie="projecthailmary">
+                <img src="images/PHM.jpg">
+                <span style="display:flex; justify-content:space-between">
+                    <p class="movietitle">PROJECT HAIL MARY</p>
+                    <button class="buybutton" data-movie="projecthailmary">BUY</button>
+                </span>
+                <p class="moviedesc">The fate of Earth rests in the hands of spaceman Ryan Gosling</p>
+            </div>
+
+        </div>
+
+        <div class="ns-row">
+
+            <div class="ns-movie-div2" data-movie="martysupreme">
+                <img src="Images/MS.jpg">
+                <span style="display:flex; justify-content:space-between">
+                    <p class="movietitle">MARTY SUPREME</p>
+                    <button class="buybutton" data-movie="martysupreme">BUY</button>
+                </span>
+                <p class="moviedesc">Timothée Chalamet portrays a table tennis prodigy in Josh Safdie's new film</p>
+            </div>
+
+            <div class="ns-movie-div3" data-movie="hoppers">
+                <img src="Images/H.jpg">
+                <span style="display:flex; justify-content:space-between">
+                    <p class="movietitle">HOPPERS</p>
+                    <button class="buybutton" data-movie="hoppers">BUY</button>
+                </span>
+                <p class="moviedesc">Scientists discover how to put human consciousness into robotic animals</p>
+            </div>
+
+            <div class="ns-movie-div3" data-movie="jurassicpark">
+                <img src="Images/JP.jpg">
+                <span style="display:flex; justify-content:space-between">
+                    <p class="movietitle">JURASSIC PARK</p>
+                    <button class="buybutton" data-movie="jurassicpark">BUY</button>
+                </span>
+                <p class="moviedesc">It's not just a walk in the park at our interactive movie party</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div id="comingsoon">
+        <h1>COMING SOON</h1>
+
+        <div class="cs-row">
+
+            <div class="cs-movie-div">
+                <p class="csdate">JUL 17</p>
+                <img src="Images/od.jpg">
+                <p class="movietitle">THE ODYSSEY</p>
+                <p class="moviedesc">Odysseus, king of Ithaca, embarks on a perilous journey to return home after the Trojan War.</p>
+            </div>
+
+            <div class="cs-movie-div">
+                <p class="csdate">DEC 18</p>
+                <img src="Images/dp.jpg">
+                <p class="movietitle">DUNE: PART THREE</p>
+                <p class="moviedesc">Third and final film in the film adaption of Frank Herbert's 1969 novel Dune Messiah.</p>
+            </div>
+
+            <div class="cs-movie-div">
+                <p class="csdate">JUL 31</p>
+                <img src="Images/sm.jpg">
+                <p class="movietitle">SPIDER-MAN: BRAND NEW DAY</p>
+                <p class="moviedesc">A strange new pattern of crimes gives rise to one of the most powerful threats Spider-Man's ever faced.</p>
+            </div>
+
+            <div class="cs-movie-div">
+                <p class="csdate">DEC 18</p>
+                <img src="Images/ad.jpg">
+                <p class="movietitle">AVENGERS: DOOMSDAY</p>
+                <p class="moviedesc">Doom Arrives.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div id="moviemodal">
+        <button id="moviemodalclose">✕</button>
+
+        <div id="trailerbox">
+            <div id="descbox"></div>
+        </div>
+
+        <div id="seatscontainer">
+            <div id="seats">
+                <div id="screen"></div>
+                <div id="screenlabel">The Screen</div>
+
+                <div id="row1" style="margin-top: 40px">
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="1"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="2"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="3"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="4"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="7"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="8"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="9"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="10"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="12"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="13"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="14"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="1" data-col="15"></div></div>
+                </div>
+
+                <div id="row2" style="margin-top: 51.7px">
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="2"></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="disseat" data-row="2" data-col="4"><svg style="height: 16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M200 104C200 73.1 225.1 48 256 48C286.9 48 312 73.1 312 104C312 134.9 286.9 160 256 160C225.1 160 200 134.9 200 104zM181.9 261.6L194.5 324.6C155.9 337 128 373.3 128 416C128 469 171 512 224 512C259.6 512 290.7 492.6 307.3 463.8C309.6 463.9 311.9 464 314.3 464L318.4 464C319.4 464 320.5 464 321.5 464L376.7 464C356.3 528.9 295.7 576 224 576C135.6 576 64 504.4 64 416C64 342.2 114 280.1 181.9 261.6zM330.5 233.5L354.2 352L414.7 352C448 352 477.9 372.7 489.6 403.9L515.1 471.9L533.8 465.7C550.6 460.1 568.7 469.2 574.3 485.9C579.9 502.6 570.8 520.8 554.1 526.4L506.1 542.4C489.8 547.8 472.1 539.4 466 523.3L429.7 426.4C427.4 420.2 421.4 416 414.7 416L328.6 416C328.2 416 327.8 416 327.3 416L314.2 416C283.7 416 257.4 394.5 251.4 364.6L229.3 253.7C222.9 221.8 247.3 192 279.9 192C304.5 192 325.7 209.4 330.5 233.5z"/></svg></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="disseat" data-row="2" data-col="5"><svg style="height: 16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M200 104C200 73.1 225.1 48 256 48C286.9 48 312 73.1 312 104C312 134.9 286.9 160 256 160C225.1 160 200 134.9 200 104zM181.9 261.6L194.5 324.6C155.9 337 128 373.3 128 416C128 469 171 512 224 512C259.6 512 290.7 492.6 307.3 463.8C309.6 463.9 311.9 464 314.3 464L318.4 464C319.4 464 320.5 464 321.5 464L376.7 464C356.3 528.9 295.7 576 224 576C135.6 576 64 504.4 64 416C64 342.2 114 280.1 181.9 261.6zM330.5 233.5L354.2 352L414.7 352C448 352 477.9 372.7 489.6 403.9L515.1 471.9L533.8 465.7C550.6 460.1 568.7 469.2 574.3 485.9C579.9 502.6 570.8 520.8 554.1 526.4L506.1 542.4C489.8 547.8 472.1 539.4 466 523.3L429.7 426.4C427.4 420.2 421.4 416 414.7 416L328.6 416C328.2 416 327.8 416 327.3 416L314.2 416C283.7 416 257.4 394.5 251.4 364.6L229.3 253.7C222.9 221.8 247.3 192 279.9 192C304.5 192 325.7 209.4 330.5 233.5z"/></svg></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="7"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="8"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="9"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="10"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="11"></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="13"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="2" data-col="14"></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                </div>
+
+                <div id="row3">
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="1"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="2"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="3"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="4"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="5"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="6"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="7"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="8"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="9"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="10"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="11"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="12"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="13"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="14"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="3" data-col="15"></div></div>
+                </div>
+
+                <div id="row4">
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="2"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="3"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="4"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="5"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="6"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="10"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="11"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="12"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="13"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="14"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="4" data-col="15"></div></div>
+                </div>
+
+                <div id="row5">
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="1"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="2"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="3"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="4"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="6"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="7"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="9"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="10"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="11"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="13"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="14"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="5" data-col="15"></div></div>
+                </div>
+
+                <div id="row6">
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="2"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="3"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="4"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="5"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="8"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="11"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="12"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="blseat"><div class="blseatin"><div class="blseatline"></div></div></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="14"></div></div>
+                    <div class="seat"><div class="seattop"></div><div class="avseat" data-row="6" data-col="15"></div></div>
+                </div>
+
+                <div id="row7" style="margin-top: 16px">
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+
+                    <div class="sofal"><div class="sofalr"></div><div class="avsofa" data-row="7" data-col="2" data-type="sofa"></div></div>
+                    <div class="sofar"><div class="avsofa" data-row="7" data-col="3" data-type="sofa"></div><div class="sofalr"></div></div>
+
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+
+                    <div class="sofal"><div class="sofalr"></div><div class="blsofa"><div class="blsofain"><div class="blsofaline"></div></div></div></div>
+                    <div class="sofar"><div class="blsofa"><div class="blsofain"><div class="blsofaline"></div></div></div><div class="sofalr"></div></div>
+
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+
+                    <div class="sofal"><div class="sofalr"></div><div class="blsofa"><div class="blsofain"><div class="blsofaline"></div></div></div></div>
+                    <div class="sofar"><div class="blsofa"><div class="blsofain"><div class="blsofaline"></div></div></div><div class="sofalr"></div></div>
+
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="sofal"><div class="sofalr"></div><div class="avsofa" data-row="7" data-col="11" data-type="sofa"></div></div>
+                    <div class="sofar"><div class="avsofa" data-row="7" data-col="12" data-type="sofa"></div><div class="sofalr"></div></div>
+                    <div class="empseat" style="height: 28.8px; width: 28.8px"></div>
+                    <div class="sofal"><div class="sofalr"></div><div class="avsofa" data-row="7" data-col="14" data-type="sofa"></div></div>
+                    <div class="sofar"><div class="avsofa" data-row="7" data-col="15" data-type="sofa"></div><div class="sofalr"></div></div>
+                    
+                </div>
+
+            </div>
+
+            <div class="pricenext">
+                <div class="pricebox">
+                    <span id="seat-total-label" style="color: whitesmoke; font-family: 'futura-pt-bold', sans-serif; font-size: 15px;"></span>
+                </div>
+                <button id="next">NEXT</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="moviemodalotherstuff" data-movie="thebride">
+        <div class="trailer" style="background-color: #1a1a1a;">
+            <a href="https://www.youtube.com/watch?v=placeholder" target="_blank" style="text-decoration: none; color: white;">
+                <div class="plbtncontainer">
+                    <div class="playbutton"><div class="triangle"></div></div>
+                    <div class="oftr">OFFICIAL TRAILER</div>
+                </div>
+            </a>
+        </div>
+        <div class="desc">
+            <div class="title">THE BRIDE! (2026)</div>
+            <div class="description">Maggie Gyllenhaal's gothic reimagining of the Bride of Frankenstein myth — a monster story told from her perspective for the first time.</div>
+        </div>
+        <div class="price">
+            <p class="pric" data-pric="799">₹799</p>
+        </div>
+    </div>
+
+    <div class="moviemodalotherstuff" data-movie="projecthailmary">
+        <div class="trailer" style="background-color: #0a1628;">
+            <a href="https://www.youtube.com/watch?v=placeholder" target="_blank" style="text-decoration: none; color: white;">
+                <div class="plbtncontainer">
+                    <div class="playbutton"><div class="triangle"></div></div>
+                    <div class="oftr">OFFICIAL TRAILER</div>
+                </div>
+            </a>
+        </div>
+        <div class="desc">
+            <div class="title">PROJECT HAIL MARY</div>
+            <div class="description">A lone astronaut wakes up with no memory on a spaceship millions of miles from Earth. Ryan Gosling stars in this thrilling sci-fi survival story.</div>
+        </div>
+        <div class="price">
+            <p class="pric" data-pric="849">₹849</p>
+        </div>
+    </div>
+
+    <div class="moviemodalotherstuff" data-movie="martysupreme">
+        <div class="trailer" style="background-color: #111;">
+            <a href="https://www.youtube.com/watch?v=placeholder" target="_blank" style="text-decoration: none; color: white;">
+                <div class="plbtncontainer">
+                    <div class="playbutton"><div class="triangle"></div></div>
+                    <div class="oftr">OFFICIAL TRAILER</div>
+                </div>
+            </a>
+        </div>
+        <div class="desc">
+            <div class="title">MARTY SUPREME</div>
+            <div class="description">Timothée Chalamet is Marty, a ping-pong prodigy who rises from the underground New York table tennis scene to become a legend. Josh Safdie directs.</div>
+        </div>
+        <div class="price">
+            <p class="pric" data-pric="749">₹749</p>
+        </div>
+    </div>
+
+    <div class="moviemodalotherstuff" data-movie="hoppers">
+        <div class="trailer" style="background-color: #0d1f0d;">
+            <a href="https://www.youtube.com/watch?v=placeholder" target="_blank" style="text-decoration: none; color: white;">
+                <div class="plbtncontainer">
+                    <div class="playbutton"><div class="triangle"></div></div>
+                    <div class="oftr">OFFICIAL TRAILER</div>
+                </div>
+            </a>
+        </div>
+        <div class="desc">
+            <div class="title">HOPPERS</div>
+            <div class="description">When scientists crack the code of consciousness transfer, humanity's definition of life will never be the same. What does it mean to be human in a robot's body?</div>
+        </div>
+        <div class="price">
+            <p class="pric" data-pric="699">₹699</p>
+        </div>
+    </div>
+
+    <div class="moviemodalotherstuff" data-movie="jurassicpark">
+        <div class="trailer" style="background-color: #1a2e10;">
+            <a href="https://www.youtube.com/watch?v=placeholder" target="_blank" style="text-decoration: none; color: white;">
+                <div class="plbtncontainer">
+                    <div class="playbutton"><div class="triangle"></div></div>
+                    <div class="oftr">OFFICIAL TRAILER</div>
+                </div>
+            </a>
+        </div>
+        <div class="desc">
+            <div class="title">JURASSIC PARK</div>
+            <div class="description">Experience the classic Spielberg film like never before in our immersive interactive screening. Life finds a way — and tonight, it finds you.</div>
+        </div>
+        <div class="price">
+            <p class="pric" data-pric="649">₹649</p>
+        </div>
+    </div>
+
+
+    <div id="paymentpage">
+        <button id="paymentclose">✕</button>
+        <div id="paymentsplit">
+            <div id="bookingsummary">
+                <h2>BOOKING SUMMARY</h2>
+                <div id="summarydetails"></div>
+            </div>
+            <div id="paymentform">
+                <h2>PAYMENT</h2>
+                <label class="pay-label">CARD NUMBER</label>
+                <input type="text" id="cardnumber" placeholder="1234 5678 9012 3456" class="payinput" maxlength="19">
+                <label class="pay-label">NAME ON CARD</label>
+                <input type="text" id="cardname" placeholder="Full Name" class="payinput">
+                <div style="display:flex; gap: 16px;">
+                    <div style="flex:1;">
+                        <label class="pay-label">EXPIRY</label>
+                        <input type="text" id="cardexpiry" placeholder="MM/YY" class="payinput" maxlength="5">
+                    </div>
+                    <div style="flex:1;">
+                        <label class="pay-label">CVV</label>
+                        <input type="text" id="cardcvv" placeholder="123" class="payinput" maxlength="3">
+                    </div>
+                </div>
+                <div style="margin-top: 12px;">
+                    <label><input type="checkbox" id="save-card"> Save card for next time</label>
+                </div>
+                <button id="confirmpay">CONFIRM PAYMENT</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="paysuccess">
+        <div id="paysuccessbox">
+            <div id="paysuccesscheck">✓</div>
+            <h2>BOOKING CONFIRMED!</h2>
+            <p id="paysuccessmsg"></p>
+            <button id="paysuccessclose">BACK TO HOME</button>
+        </div>
+    </div>
+
+
+    <div id="seattooltip"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,1547 @@
+@font-face {
+    font-family: "fortnite";
+    src: url(fonts/Burbank-Big-Condensed-Black.otf) format('opentype');
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+body {
+    background-color: #101820;
+    color: whitesmoke;
+    margin: 0;
+}
+html.noscroll,
+body.noscroll {
+    overflow: hidden;
+    height: 100%;
+}
+
+header {
+    background-color: black;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: 0px;
+    height: 56px;
+    z-index: 1000;
+}
+
+header button{
+    color: white;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    background-color: black;
+    padding: 17px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+header button:hover{
+    color: #f5b942; 
+    background-color: #121212;
+}
+
+#headerdiv {
+    display: flex;
+    justify-content: center;
+    column-gap: 5em;
+}
+
+#logospan {
+    display: inline-block;
+    vertical-align: middle;
+    width: 100px; 
+    height: 55px;
+    position: relative;
+    margin-right: 20px;
+}
+
+#logo {
+    height: 85px;
+    padding: 0;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%); 
+    top: 0; 
+    z-index: 10;
+}
+
+#links {
+    display: inline-block;
+}
+
+#otherlinks {
+    display: flex;
+    align-items: center;
+}
+
+.locationbutton {
+    position: relative;
+    display: inline-block;
+}
+#locationbtn{
+    color:#f5b942
+}
+
+#locationdropdown {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 150px;
+    display: none;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+#locationdropdown.show {
+    display: block;
+}
+#locationbtn.active {
+    background: #F5F5F5;
+    color: black;
+    
+}
+#locationdropdown button {
+    display: block;
+    background-color: #F5F5F5;
+    color: black;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 400;
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    border-radius: 0px;
+}
+#locationdropdown button:hover{
+    background-color: #E5E5E5;
+    
+}
+
+.moviebutton {
+    position: relative;
+    display: inline-block;
+}
+
+#moviedropdown {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    width: 150px;
+    display: none;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+#moviedropdown.show {
+    display: block;
+}
+#moviebtn.active {
+    background: #F5F5F5;
+    color: black;
+    
+}
+#moviedropdown button {
+    display: block;
+    background-color: #F5F5F5;
+    color: black;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 400;
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    border-radius: 0px;
+}
+#moviedropdown button:hover{
+    background-color: #E5E5E5;
+    
+}
+
+#signin {
+    padding: 10px;
+    padding-right: 17px;
+    padding-left: 17px;
+    font-size: 15px;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 500;
+    margin-right: 30px;
+    margin-bottom: px;
+
+}
+#signin:hover {
+    color: white;
+}
+
+#searchicon {
+    padding: 0px;
+    margin-top: 3px;
+}
+.material-symbols-outlined {
+    font-size: 25px;
+}
+#searchicon:hover {
+    background-color: black;
+    color: white;
+}
+
+#nowshowing{
+    background-color: #ba0c2fcc;
+    height: 1050px;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+    text-align: center;
+    padding: 8px;
+    scroll-margin-top: 70px;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+}
+.ns-row{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.ns-movie-div1{
+    width: 36.8227249vw;
+    min-width: 17.7538138vw;
+    height: 420.4px;
+    background-color: black;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    display: inline-block;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.ns-movie-div1:hover{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.ns-movie-div1 img{
+    height: 341px;
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    object-fit: cover;
+    object-position: center;
+}
+.movietitle{
+    color: white;
+    display: inline-block;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+.moviedesc{
+    color: #ffffff8c;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-weight: 300;
+    margin-top: 0px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.buybutton{
+    color: #f5b942;
+    border-color: #f5b942;
+    background-color: black;
+    cursor: pointer;
+    height: 25px;
+    width: 60px;
+    border-radius: 4px;
+    margin-right: 15px;
+    margin-left: 15px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-decoration: none;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+}
+.buybutton:hover{
+    background-color: #f5b942;
+    color: black;
+}
+.ns-movie-div2{
+    width: 36.8227249vw;
+    min-width: 17.7538138vw;
+    height: 482.2px;
+    background-color: black;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    display: inline-block;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.ns-movie-div2:hover{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.ns-movie-div2 img{
+    height: 341px;
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    object-fit: cover;
+    object-position: center;
+}
+.ns-movie-div3{
+    width: 17.7538138vw;
+    height: 482.2px;
+    background-color: black;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    display: inline-block;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.ns-movie-div3:hover{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.ns-movie-div3 img{
+    height: 341px;
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#comingsoon {
+    background-color: #222222;
+    height: 700px;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    text-align: center;
+    padding: 8px;
+    scroll-margin-top: 70px;
+
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+}
+.cs-row{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.cs-movie-div{
+    width: 17.7538138vw;
+    height: 579.8px;
+    background-color: black;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    display: inline-block;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+}
+.cs-movie-div:hover{
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.cs-movie-div img{
+    height: 401px;
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    object-fit: cover;
+    object-position: center;
+}
+.csdate {
+    background-color: #f5b342;
+    color: black;
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 0;
+    padding: .25rem .5rem;
+    border-top-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    font-size: 0.9em;
+}
+
+#signinmodalcontainer{
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(3px);
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s;
+}
+#signinmodalcontainer.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+#signinmodal{
+    color: black;
+    background-color: whitesmoke;
+    height: 485.3px;
+    width: 500px;
+    border-radius: 7px;
+    text-align: center;
+
+    transform: translateY(100px); 
+    transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    user-select: text;
+
+}
+#signinmodal.join{
+    color: black;
+    background-color: whitesmoke;
+    height: 565.3px;
+    width: 500px;
+    border-radius: 7px;
+    text-align: center;
+
+    transform: translateY(100px); 
+    transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    user-select: text;
+}
+
+#signinmodalcontainer.show #signinmodal{
+    transform: translateY(0);
+}
+
+#signinmodalheader{
+    height: 48px;
+    margin-bottom: 16px;
+    background-color: #ba0c2fcc;
+    border-top-right-radius: 7px;
+    border-top-left-radius: 7px;
+}
+
+#signinformoptionbuttonsdiv{
+    display: flex;
+    justify-content: center;
+    height: 30px;
+
+}
+#signinformoptionbuttons{
+    background-color: #DADADA;
+    border-radius: 5px;
+    height: 30px;
+    width: 200px;
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+#sibutton{
+    font-family: "futura-pt", sans-serif;
+    font-weight: 450;
+    font-size: 13px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 98px;
+
+}
+#sibutton:hover{
+    color: #9A9A9A;
+}
+#sibutton.notactive{
+    background-color: #DADADA;
+    color: #5C5C5C;
+}
+
+#joinbutton {
+    font-family: "futura-pt", sans-serif;
+    font-weight: 450;
+    font-size: 13px;
+    background-color: #DADADA;
+    color: #5C5C5C;
+    border: none;
+    border-radius: 5px;
+    height: 30px;
+    width: 98px;
+}
+#joinbutton:hover{
+    color: #9A9A9A;
+}
+#joinbutton.active{
+    background-color: black;
+    color: white;
+}
+
+.e-p-label{
+    color: #686868;
+    display: block;
+    padding-right: 32px;
+    padding-left: 32px;
+    text-align: left;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+}
+.fn-ln-label{
+    color: #686868;
+    display: block;
+    text-align: left;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.typeinput1, .typeinput2{
+    box-sizing: border-box;
+    height: 40px;
+    width: 436px;
+    padding-right: 8px;
+    padding-left: 8px;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+.nametypeinput{
+    box-sizing: border-box;
+    height: 40px;
+    width: 210.4px;
+    padding-right: 8px;
+    padding-left: 8px;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+#forms{
+    position: relative;
+    height: 335.3px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+#signinform{
+    height: 335.3px;
+    width: 100%;
+    opacity: 1;
+    visibility: visible;
+    position: absolute;
+    top: 0;
+}
+#signinform.remove{
+    opacity: 0;
+    visibility: hidden;
+}
+
+#joinform{
+    height: 335.3px;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: 0;
+}
+#joinform.show{
+    opacity: 1;
+    visibility: visible;
+}
+
+.termsreminder{
+    font-size: 12px;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 400;
+    text-align: left;
+}
+
+#sisubmitbtn, #joinsubmitbtn{
+    height: 36px;
+    width: 432px;
+    color: black;
+}
+
+
+#searchmodalcontainer{
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(3px);
+    
+    display: flex;
+    align-items: top;
+    justify-content: center;
+
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease, visibility 0.3s;
+}
+#searchmodalcontainer.show{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+#searchmodal{
+    height: 460px;
+    width: 1060px;
+    background-color: #F5F5F5;
+    color: black;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    
+}
+#searchinputdiv{
+    height: 34.8px;
+    width: 916.2px;
+    display: flex;
+    justify-content: right;
+    margin-left: 6.78%;
+    margin-top: 10px;
+    background-color: #F2F2F2;
+    font: var(--regular);
+    border: 2px solid #0151BB;
+    border-radius: 2px;
+}
+#searchinput{
+    height: 34.8px;
+    width: 864.6px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+
+#moviemodal{
+    background-color: #101820;
+    
+    display: flex;
+    position: fixed;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    
+    top: 56px;
+    bottom: 0;
+    right: 0;
+    left: 0;
+
+}
+#moviemodal.show{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#moviemodalclose{
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+    
+    color: white;
+    background-color: #101820;
+    border: none;
+    font-size: 20px;
+}
+
+#trailerbox{
+    background-color: #222222;
+    height: 417.6px;
+    width: 773.333px;
+    border-radius: 3px;
+
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+#descbox{
+    height: 100px;
+    width: 763.333px;
+
+    position: absolute;
+    bottom: -105px;
+}
+
+#seatscontainer{
+    background-color: #222222;
+    height: 479.5px;
+    width: 500px;
+
+    position: absolute;
+    top: 50px;
+    right: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+}
+#seats{
+    height: 447.5px;
+    width: 436px;
+    padding-right: 30.1px;
+    padding-left: 30.1px;
+    
+}
+#screen{
+    background-color: #A7A7A7;
+    height: 10px;
+    width: 100%;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-top: 30px;
+}
+#screenlabel{
+    text-align: center;
+    height: 24px;
+    width: 100%;
+}
+#row1, #row3, #row4, #row5, #row6{
+    height: 31.7px;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 0;
+
+    display: flex;
+    align-items: top;
+}
+#row2, #row7{
+    height: 31.7px;
+    width: 100%;
+    margin-bottom: 0;
+
+    display: flex;
+    align-items: top;
+}
+
+.seat{
+    height: 28.8px;
+    width: 28.8px;
+    position: relative;
+}
+.seattop{
+    height: 5.8px;
+    width: 23px;
+    border-radius: 2px;
+    position: absolute;
+    top: 0;
+    left: 2.9px;
+
+    background-color: #555555;
+}
+.avseat{
+    height: 19px;
+    width: 19px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 4.9px;
+    cursor: pointer;
+
+    background-color: white;
+}
+.avseat:hover{
+    background-color: #BA0C2F;
+}
+.avseat.sel{
+    background-color: #BA0C2F;
+}
+.blseat{
+    height: 19px;
+    width: 19px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 4.9px;
+
+    background-color: #6E6D6B;
+}
+.blseatin{
+    background-color: black;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    position: absolute;
+    top: 2.3px;
+    left: 2px;
+}
+.blseatline{
+    height: 3px;
+    width: 17px;
+    transform: rotate(45deg);
+    background-color: #6E6D6B;
+    position: absolute;
+    top: 6.3px;
+    left: -0.3px;
+}
+.disseat{
+    height: 19.3px;
+    width: 19.3px;
+    border-radius: 3px;
+    background-color: white;
+    color: black;
+    position: absolute;
+    bottom: 0;
+    left: 4.9px;
+    cursor: pointer;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.disseat:hover{
+    background-color: #BA0C2F;
+}
+.disseat.sel{
+    background-color: #BA0C2F;
+}
+
+.sofal{
+    height: 28.8px;
+    width: 28.8px;
+    position: relative;
+
+    display: flex;
+    justify-content: left;
+    align-items: bottom;
+}
+.sofar{
+    height: 28.8px;
+    width: 28.8px;
+    position: relative;
+    
+    display: flex;
+    justify-content: right;
+    align-items: bottom;
+}
+.sofalr{
+    height: 23px;
+    width: 5.8px;
+    border-radius: 2px;
+    position: absolute;
+    top: 2.9px;
+
+    background-color: #555555;
+}
+.avsofa{
+    height: 19px;
+    width: 19px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 4.9px;
+    cursor: pointer;
+    margin-right: 5.8px;
+    margin-left: 5.8px;
+
+    background-color: white;
+}
+.avsofa:hover{
+    background-color: #BA0C2F;
+}
+.avsofa.sel{
+    background-color: #BA0C2F;
+}
+.blsofa{
+    height: 19px;
+    width: 19px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 4.9px;
+    margin-right: 5.8px;
+    margin-left: 5.8px;
+
+    background-color: #6E6D6B;
+}
+.blsofain{
+    background-color: black;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    position: absolute;
+    top: 2.3px;
+    left: 2px;
+}
+.blsofaline{
+    height: 3px;
+    width: 17px;
+    transform: rotate(45deg);
+    background-color: #6E6D6B;
+    position: absolute;
+    top: 6.3px;
+    left: -0.3px;
+}
+
+.pricenext{
+    height: 40px;
+    width: 500px;
+
+    position: absolute;
+    bottom: -45px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pricebox{
+    height: 40px;
+    margin-left: 10px;
+}
+.pricenext button{
+    width: 80px;
+    height: 40px;
+    border-radius: 3px;
+    background-color: #BA0C2F;
+    border: none;
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+}
+.pricenext button:hover{
+    background-color: #101820;
+    color: #BA0C2F;
+    border: solid;
+    border-color: #BA0C2F;
+    border-width: 2px;
+}
+
+.moviemodalotherstuff{
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    position: fixed;
+}
+.moviemodalotherstuff.show{
+    opacity: 1;
+    visibility: visible;
+}
+
+.trailer{
+    pointer-events: auto;
+    position: absolute;
+    top: 106px;
+    left: 100px;
+
+    height: 417.6px;
+    width: 773.333px;
+    border-radius: 3px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+
+    cursor: pointer;
+}
+.plbtncontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.playbutton{
+    height: 100px;
+    width: 100px;
+
+    border: solid 6px white;
+    border-radius: 50%;
+
+    background-color: transparent;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 30px solid transparent;
+    border-right: 30px solid transparent;
+    border-bottom: 48px solid white;
+    margin-left: 14px;
+    
+    transform: rotate(90deg);
+}
+.oftr{
+    height: 26.5px;
+    margin-top: 20px;
+    
+}
+.desc{
+    pointer-events: auto;
+    position: absolute;
+    top: 528.6px;
+    left: 100px;
+
+    height: 106.6px;
+    width: 763.333px;
+    padding: 5px;
+}
+.title{
+    height: 40px;
+    width: 100%;
+
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+.description{
+    height: 60px;
+    width: 100%;
+
+    margin-top: 5px;
+    font-family: "futura-pt", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+
+    display: flex;
+    align-items: top;
+    justify-content: left;
+}
+.price{
+    pointer-events: auto;
+    position: absolute;
+    top: 590.5px;
+    right: 519.2px;
+
+    font-family: "futura-pt-bold", sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    height: 40px;
+    width: 80px;
+
+    display: flex;
+    align-items: center;
+}
+
+#gc{
+    height: 100%;
+    width: 400px;
+    background-color: tomato;
+    color: black;
+    position: fixed;
+    right: 0;
+    z-index: 3000;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    
+    font-family: "futura-pt", sans-serif;
+
+}
+#gc.show{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#me{
+    height: 100%;
+    width: 400px;
+    background-color: tomato;
+    color: black;
+    position: fixed;
+    left: 0;
+    z-index: 3000;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    
+    font-family: "futura-pt", sans-serif;
+
+}
+#me.show{
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+/* ========== SEARCH RESULTS ========== */
+#searchresults {
+    padding: 10px 6.78%;
+    max-height: 400px;
+    overflow-y: auto;
+}
+.search-result-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 8px;
+    cursor: pointer;
+    border-bottom: 1px solid #e0e0e0;
+    font-family: "futura-pt-bold", sans-serif;
+}
+.search-result-item:hover {
+    background-color: #ececec;
+}
+.search-result-item img {
+    width: 40px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+.search-result-title {
+    font-size: 16px;
+    color: #101820;
+}
+.search-result-desc {
+    font-size: 12px;
+    color: #666;
+    font-weight: 400;
+    font-family: "futura-pt", sans-serif;
+    margin-top: 2px;
+}
+.search-noresult {
+    color: #888;
+    font-family: "futura-pt", sans-serif;
+    font-size: 15px;
+    padding: 10px 0;
+}
+
+/* ========== GIFT CARDS PANEL ========== */
+#gc {
+    background-color: #1a1a1a;
+    color: whitesmoke;
+    overflow-y: auto;
+}
+#gc-inner {
+    width: 100%;
+    padding: 24px 20px;
+    box-sizing: border-box;
+}
+.gc-card {
+    background-color: #222;
+    border-radius: 5px;
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+.gc-card-img {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gc-card-label {
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: white;
+    opacity: 0.9;
+}
+.gc-card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 14px;
+}
+.gc-pric {
+    color: #f5b942;
+}
+.gc-qty-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 8px 12px;
+    border-top: 1px solid #333;
+}
+.gc-qty-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: "futura-pt-bold", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gc-qty-btn:hover {
+    background-color: #ba0c2f;
+}
+.gc-qty {
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 16px;
+    min-width: 20px;
+    text-align: center;
+}
+.gc-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 16px;
+    margin-top: 10px;
+    padding: 8px 4px;
+    border-top: 1px solid #333;
+}
+.gc-total-val {
+    color: #f5b942;
+}
+#gc-checkout-btn {
+    width: 100%;
+    height: 40px;
+    margin-top: 14px;
+    background-color: #ba0c2f;
+    color: white;
+    border: none;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+#gc-checkout-btn:hover {
+    background-color: #900920;
+}
+
+/* ========== SNACKS PANEL ========== */
+#me {
+    background-color: #1a1a1a;
+    color: whitesmoke;
+    overflow-y: auto;
+}
+#me-inner {
+    width: 100%;
+    padding: 24px 20px;
+    box-sizing: border-box;
+}
+.snack-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 4px;
+    border-bottom: 1px solid #2e2e2e;
+}
+.snack-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.snack-name {
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 14px;
+}
+.snack-pric {
+    font-family: "futura-pt", sans-serif;
+    font-size: 13px;
+    color: #f5b942;
+}
+.snack-qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.snack-qty-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: "futura-pt-bold", sans-serif;
+}
+.snack-qty-btn:hover {
+    background-color: #ba0c2f;
+}
+.snack-qty {
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 15px;
+    min-width: 18px;
+    text-align: center;
+}
+.snack-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 16px;
+    margin-top: 10px;
+    padding: 8px 4px;
+    border-top: 1px solid #444;
+}
+.snack-total-val {
+    color: #f5b942;
+}
+#snack-add-btn {
+    width: 100%;
+    height: 40px;
+    margin-top: 14px;
+    background-color: #ba0c2f;
+    color: white;
+    border: none;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+#snack-add-btn:hover {
+    background-color: #900920;
+}
+
+/* ========== SEAT TOOLTIP ========== */
+#seattooltip {
+    position: fixed;
+    background-color: #222;
+    color: white;
+    font-family: "futura-pt", sans-serif;
+    font-size: 13px;
+    padding: 5px 10px;
+    border-radius: 3px;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s;
+    z-index: 9999;
+    white-space: nowrap;
+}
+#seattooltip.visible {
+    opacity: 1;
+}
+
+/* ========== SEAT RIPPLE ========== */
+.seat-ripple {
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(186, 12, 47, 0.4);
+    width: 30px;
+    height: 30px;
+    transform: scale(0);
+    animation: rippleAnim 0.4s ease-out forwards;
+    pointer-events: none;
+    top: 50%;
+    left: 50%;
+    margin-left: -15px;
+    margin-top: -15px;
+}
+@keyframes rippleAnim {
+    to {
+        transform: scale(3);
+        opacity: 0;
+    }
+}
+
+/* ========== PAYMENT PAGE ========== */
+#paymentpage {
+    position: fixed;
+    inset: 0;
+    top: 56px;
+    background-color: #101820;
+    z-index: 4000;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    overflow-y: auto;
+    transition: opacity 0.25s ease, visibility 0.25s;
+}
+#paymentpage.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+#paymentclose {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    font-family: "futura-pt-bold", sans-serif;
+    padding: 8px 12px;
+}
+#paymentclose:hover {
+    color: #f5b942;
+    background: transparent;
+}
+#paymentsplit {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 60px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+#bookingsummary, #paymentform {
+    flex: 1;
+    min-width: 280px;
+    max-width: 420px;
+}
+#bookingsummary h2, #paymentform h2 {
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: white;
+    border-bottom: 2px solid #ba0c2f;
+    padding-bottom: 8px;
+}
+#summarydetails {
+    font-family: "futura-pt", sans-serif;
+    font-size: 15px;
+    color: #ccc;
+    line-height: 1.8;
+}
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+.summary-line.total {
+    border-bottom: none;
+    border-top: 2px solid #444;
+    margin-top: 8px;
+    padding-top: 10px;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 17px;
+    color: #f5b942;
+}
+.pay-label {
+    display: block;
+    color: #aaa;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 13px;
+    margin-top: 14px;
+    margin-bottom: 5px;
+}
+.payinput {
+    width: 100%;
+    box-sizing: border-box;
+    height: 40px;
+    background-color: #1e2a3a;
+    border: 1px solid #334;
+    color: white;
+    font-family: "futura-pt", sans-serif;
+    font-size: 15px;
+    padding: 0 10px;
+    border-radius: 3px;
+    outline: none;
+}
+.payinput:focus {
+    border-color: #ba0c2f;
+}
+#confirmpay {
+    width: 100%;
+    height: 44px;
+    margin-top: 22px;
+    background-color: #ba0c2f;
+    color: white;
+    border: none;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+#confirmpay:hover {
+    background-color: #900920;
+}
+#paymentform label {
+    font-family: "futura-pt", sans-serif;
+    font-size: 13px;
+    color: #aaa;
+    cursor: pointer;
+}
+
+/* ========== PAYMENT SUCCESS ========== */
+#paysuccess {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.7);
+    backdrop-filter: blur(4px);
+    z-index: 5000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s;
+}
+#paysuccess.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+#paysuccessbox {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    padding: 48px 56px;
+    text-align: center;
+    max-width: 420px;
+    width: 90%;
+}
+#paysuccesscheck {
+    font-size: 52px;
+    color: #2ecc71;
+    margin-bottom: 12px;
+}
+#paysuccessbox h2 {
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 22px;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+#paysuccessmsg {
+    font-family: "futura-pt", sans-serif;
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 24px;
+}
+#paysuccessclose {
+    background-color: #ba0c2f;
+    color: white;
+    border: none;
+    font-family: "futura-pt-bold", sans-serif;
+    font-size: 14px;
+    padding: 10px 28px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+#paysuccessclose:hover {
+    background-color: #900920;
+}
